@@ -1,0 +1,5 @@
+C:\Users\Lenovo\OneDrive - Egyptian E-Learning University\Desktop\RestaurantOS\RestaurantOS\obj\Debug\net8.0-windows\RestaurantOS.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive - Egyptian E-Learning University\Desktop\RestaurantOS\RestaurantOS\obj\Debug\net8.0-windows\RestaurantOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive - Egyptian E-Learning University\Desktop\RestaurantOS\RestaurantOS\obj\Debug\net8.0-windows\RestaurantOS.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive - Egyptian E-Learning University\Desktop\RestaurantOS\RestaurantOS\obj\Debug\net8.0-windows\RestaurantOS.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive - Egyptian E-Learning University\Desktop\RestaurantOS\RestaurantOS\obj\Debug\net8.0-windows\RestaurantOS.csproj.CoreCompileInputs.cache
