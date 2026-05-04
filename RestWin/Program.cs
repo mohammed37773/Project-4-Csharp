@@ -21,6 +21,7 @@ var product = await productService.GetByIdAsync(1);
 
 
         var form = new EditProductForm(product, productService, categoryService);
-        Application.Run(form);
+        var addForm = new AddProductForm(productService, categoryService);
+        Application.Run(addForm);
     }
 }

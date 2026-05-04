@@ -2841,11 +2841,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\RestWin.csproj",
+      "projectUniqueName": "D:\\Project-4-Csharp-main (2)\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\RestWin.csproj",
       "projectName": "RestWin",
-      "projectPath": "D:\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\RestWin.csproj",
+      "projectPath": "D:\\Project-4-Csharp-main (2)\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\RestWin.csproj",
       "packagesPath": "C:\\Users\\dann7\\.nuget\\packages\\",
-      "outputPath": "D:\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\obj\\",
+      "outputPath": "D:\\Project-4-Csharp-main (2)\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestWin\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2866,8 +2866,8 @@
         "net9.0-windows7.0": {
           "targetAlias": "net9.0-windows",
           "projectReferences": {
-            "D:\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestaurantOS\\RestaurantOS.csproj": {
-              "projectPath": "D:\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestaurantOS\\RestaurantOS.csproj"
+            "D:\\Project-4-Csharp-main (2)\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestaurantOS\\RestaurantOS.csproj": {
+              "projectPath": "D:\\Project-4-Csharp-main (2)\\Project-4-Csharp-main\\Project-4-Csharp-main\\RestaurantOS\\RestaurantOS.csproj"
             }
           }
         }
