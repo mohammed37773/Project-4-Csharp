@@ -1,4 +1,4 @@
-namespace RestWin.Forms;
+﻿namespace RestWin.Forms;
 
 partial class AddProductForm
 {
@@ -13,192 +13,277 @@ partial class AddProductForm
 
     private void InitializeComponent()
     {
-        this.Text            = "Add New Product";
-        this.Size            = new Size(500, 620);
-        this.MinimumSize     = new Size(500, 620);
-        this.MaximumSize     = new Size(500, 620);
-        this.StartPosition   = FormStartPosition.CenterScreen;
-        this.FormBorderStyle = FormBorderStyle.FixedDialog;
-        this.MaximizeBox     = false;
-        this.MinimizeBox     = false;
-        this.BackColor       = WHITE;
-        this.Font            = new Font("Segoe UI", 9.5f, FontStyle.Regular);
-        this.RightToLeft     = RightToLeft.No;
-
-        // ── Header ──────────────────────────────────────────────────
-        var pnlHeader = new Panel
-        {
-            Dock      = DockStyle.Top,
-            Height    = 60,
-            BackColor = PRIMARY,
-        };
-        var lblTitle = new Label
-        {
-            Text      = "Add New Product",
-            ForeColor = WHITE,
-            Font      = new Font("Segoe UI", 14f, FontStyle.Bold),
-            AutoSize  = false,
-            Dock      = DockStyle.Fill,
-            TextAlign = ContentAlignment.MiddleLeft,
-            Padding   = new Padding(20, 0, 0, 0)
-        };
-        pnlHeader.Controls.Add(lblTitle);
-
-        // ── Footer ──────────────────────────────────────────────────
-        var pnlFooter = new Panel
-        {
-            Dock      = DockStyle.Bottom,
-            Height    = 68,
-            BackColor = LIGHT_BG,
-        };
-
-        btnSave = new Button
-        {
-            Text      = "Add Product",
-            Size      = new Size(150, 42),
-            Location  = new Point(20, 13),
-            FlatStyle = FlatStyle.Flat,
-            BackColor = PRIMARY,
-            ForeColor = WHITE,
-            Font      = new Font("Segoe UI", 10f, FontStyle.Bold),
-            Cursor    = Cursors.Hand
-        };
-        btnSave.FlatAppearance.BorderSize         = 0;
-        btnSave.FlatAppearance.MouseOverBackColor = Color.FromArgb(10, 140, 90);
-        btnSave.Click += btnSave_Click;
-
-        btnCancel = new Button
-        {
-            Text      = "Close",
-            Size      = new Size(90, 42),
-            Location  = new Point(178, 13),
-            FlatStyle = FlatStyle.Flat,
-            BackColor = BTN_CANCEL,
-            ForeColor = BTN_CANCEL_T,
-            Font      = new Font("Segoe UI", 10f),
-            Cursor    = Cursors.Hand
-        };
-        btnCancel.FlatAppearance.BorderSize  = 1;
-        btnCancel.FlatAppearance.BorderColor = BORDER;
+        panel1 = new Panel();
+        lblTitle = new Label();
+        pnlFooter = new Panel();
+        btnCancel = new Button();
+        btnSave = new Button();
+        pnlBody = new Panel();
+        lblError = new Label();
+        chkAvailable = new CheckBox();
+        txtDescription = new TextBox();
+        lblDescription = new Label();
+        txtPrice = new TextBox();
+        lblPrice = new Label();
+        cmbCategory = new ComboBox();
+        lblCategory = new Label();
+        txtName = new TextBox();
+        lblName = new Label();
+        panel1.SuspendLayout();
+        pnlFooter.SuspendLayout();
+        pnlBody.SuspendLayout();
+        SuspendLayout();
+        // 
+        // panel1
+        // 
+        panel1.BackColor = Color.FromArgb(14, 159, 104);
+        panel1.Controls.Add(lblTitle);
+        panel1.Dock = DockStyle.Top;
+        panel1.Location = new Point(0, 0);
+        panel1.Name = "panel1";
+        panel1.Size = new Size(482, 60);
+        panel1.TabIndex = 1;
+        // 
+        // lblTitle
+        // 
+        lblTitle.Dock = DockStyle.Fill;
+        lblTitle.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+        lblTitle.ForeColor = Color.White;
+        lblTitle.Location = new Point(0, 0);
+        lblTitle.Name = "lblTitle";
+        lblTitle.Padding = new Padding(20, 0, 0, 0);
+        lblTitle.Size = new Size(482, 60);
+        lblTitle.TabIndex = 0;
+        lblTitle.Text = " Product";
+        lblTitle.TextAlign = ContentAlignment.MiddleLeft;
+        lblTitle.Click += lblTitle_Click;
+        // 
+        // pnlFooter
+        // 
+        pnlFooter.BackColor = Color.FromArgb(231, 248, 243);
+        pnlFooter.Controls.Add(btnCancel);
+        pnlFooter.Controls.Add(btnSave);
+        pnlFooter.Dock = DockStyle.Bottom;
+        pnlFooter.Location = new Point(0, 505);
+        pnlFooter.Name = "pnlFooter";
+        pnlFooter.Size = new Size(482, 68);
+        pnlFooter.TabIndex = 2;
+        // 
+        // btnCancel
+        // 
+        // btnCancel
+        btnCancel.BackColor = SystemColors.ButtonFace;
+        btnCancel.Cursor = Cursors.Hand;
+        btnCancel.DialogResult = DialogResult.Cancel;
+        btnCancel.FlatAppearance.BorderColor = Color.FromArgb(200, 230, 218);
+        btnCancel.FlatStyle = FlatStyle.Flat;
+        btnCancel.Font = new Font("Segoe UI", 10F);
+        btnCancel.ForeColor = Color.FromArgb(80, 90, 85);
+        btnCancel.Location = new Point(178, 13);
+        btnCancel.Name = "btnCancel";
+        btnCancel.Size = new Size(90, 42);
+        btnCancel.TabIndex = 2;
+        btnCancel.Text = "Cancel";
+        btnCancel.UseVisualStyleBackColor = false;
         btnCancel.Click += btnCancel_Click;
 
-        pnlFooter.Controls.AddRange(new Control[] { btnSave, btnCancel });
 
-        // ── Body ────────────────────────────────────────────────────
-        var pnlBody = new Panel
-        {
-            Location  = new Point(0, 60),
-            Size      = new Size(484, 461),
-            BackColor = WHITE,
-        };
+        // btnSave
+        btnSave.BackColor = Color.FromArgb(14, 159, 104);
+        btnSave.Cursor = Cursors.Hand;
+        btnSave.FlatStyle = FlatStyle.Flat;
+        btnSave.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+        btnSave.ForeColor = Color.White;
+        btnSave.Location = new Point(280, 13);
+        btnSave.Name = "btnSave";
+        btnSave.Size = new Size(150, 42);
+        btnSave.TabIndex = 1;
+        btnSave.Text = "Save";
+        btnSave.UseVisualStyleBackColor = false;
+        btnSave.Click += btnSave_Click;
+        // 
+        // pnlBody
+        // 
+        pnlBody.Controls.Add(lblError);
+        pnlBody.Controls.Add(chkAvailable);
+        pnlBody.Controls.Add(txtDescription);
+        pnlBody.Controls.Add(lblDescription);
+        pnlBody.Controls.Add(txtPrice);
+        pnlBody.Controls.Add(lblPrice);
+        pnlBody.Controls.Add(cmbCategory);
+        pnlBody.Controls.Add(lblCategory);
+        pnlBody.Controls.Add(txtName);
+        pnlBody.Controls.Add(lblName);
+        pnlBody.ForeColor = Color.White;
+        pnlBody.Location = new Point(0, 60);
+        pnlBody.Name = "pnlBody";
+        pnlBody.Size = new Size(484, 461);
+        pnlBody.TabIndex = 3;
+        // 
+        // lblError
+        // 
+        lblError.Font = new Font("Segoe UI", 9F);
+        lblError.ForeColor = Color.FromArgb(200, 40, 40);
+        lblError.Location = new Point(24, 408);
+        lblError.Name = "lblError";
+        lblError.Size = new Size(436, 32);
+        lblError.TabIndex = 9;
+        lblError.Visible = false;
+        // 
+        // chkAvailable
+        // 
+        chkAvailable.AutoSize = true;
+        chkAvailable.Checked = true;
+        chkAvailable.CheckState = CheckState.Checked;
+        chkAvailable.FlatAppearance.BorderColor = Color.FromArgb(4, 159, 104);
+        chkAvailable.FlatAppearance.CheckedBackColor = Color.FromArgb(14, 159, 104);
+        chkAvailable.FlatStyle = FlatStyle.Flat;
+        chkAvailable.Font = new Font("Segoe UI", 10F);
+        chkAvailable.ForeColor = Color.FromArgb(30, 40, 35);
+        chkAvailable.Location = new Point(24, 364);
+        chkAvailable.Name = "chkAvailable";
+        chkAvailable.Size = new Size(96, 27);
+        chkAvailable.TabIndex = 8;
+        chkAvailable.Text = "Available";
+        chkAvailable.UseVisualStyleBackColor = true;
+        // 
+        // txtDescription
+        // 
+        txtDescription.BackColor = Color.FromArgb(231, 248, 243);
+        txtDescription.BorderStyle = BorderStyle.FixedSingle;
+        txtDescription.Font = new Font("Segoe UI", 10F);
+        txtDescription.ForeColor = Color.FromArgb(30, 40, 35);
+        txtDescription.Location = new Point(24, 270);
+        txtDescription.Multiline = true;
+        txtDescription.Name = "txtDescription";
+        txtDescription.ScrollBars = ScrollBars.Vertical;
+        txtDescription.Size = new Size(436, 76);
+        txtDescription.TabIndex = 7;
+        // 
+        // lblDescription
+        // 
+        lblDescription.AutoSize = true;
+        lblDescription.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblDescription.ForeColor = Color.FromArgb(120, 140, 130);
+        lblDescription.Location = new Point(24, 248);
+        lblDescription.Name = "lblDescription";
+        lblDescription.Size = new Size(163, 20);
+        lblDescription.TabIndex = 6;
+        lblDescription.Text = "Description (optional)";
+        // 
+        // txtPrice
+        // 
+        txtPrice.BackColor = Color.FromArgb(231, 248, 243);
+        txtPrice.BorderStyle = BorderStyle.FixedSingle;
+        txtPrice.Font = new Font("Segoe UI", 10F);
+        txtPrice.ForeColor = Color.FromArgb(30, 40, 35);
+        txtPrice.Location = new Point(24, 194);
+        txtPrice.Name = "txtPrice";
+        txtPrice.Size = new Size(160, 30);
+        txtPrice.TabIndex = 5;
+        // 
+        // lblPrice
+        // 
+        lblPrice.AutoSize = true;
+        lblPrice.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblPrice.ForeColor = Color.FromArgb(120, 140, 130);
+        lblPrice.Location = new Point(24, 172);
+        lblPrice.Name = "lblPrice";
+        lblPrice.Size = new Size(78, 20);
+        lblPrice.TabIndex = 4;
+        lblPrice.Text = "Price (EG)";
+        // 
+        // cmbCategory
+        // 
+        cmbCategory.BackColor = Color.FromArgb(231, 248, 243);
+        cmbCategory.DropDownStyle = ComboBoxStyle.DropDownList;
+        cmbCategory.FlatStyle = FlatStyle.Flat;
+        cmbCategory.Font = new Font("Segoe UI", 10F);
+        cmbCategory.ForeColor = Color.FromArgb(30, 40, 35);
+        cmbCategory.FormattingEnabled = true;
+        cmbCategory.Location = new Point(24, 118);
+        cmbCategory.Name = "cmbCategory";
+        cmbCategory.Size = new Size(436, 31);
+        cmbCategory.TabIndex = 3;
+        // 
+        // lblCategory
+        // 
+        lblCategory.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblCategory.ForeColor = Color.FromArgb(120, 140, 130);
+        lblCategory.Location = new Point(24, 96);
+        lblCategory.Name = "lblCategory";
+        lblCategory.Size = new Size(110, 25);
+        lblCategory.TabIndex = 2;
+        lblCategory.Text = "Category";
+        // 
+        // txtName
+        // 
+        txtName.BackColor = Color.FromArgb(231, 248, 243);
+        txtName.BorderStyle = BorderStyle.FixedSingle;
+        txtName.Font = new Font("Segoe UI", 10F);
+        txtName.ForeColor = Color.FromArgb(30, 40, 35);
+        txtName.Location = new Point(24, 42);
+        txtName.Name = "txtName";
+        txtName.Size = new Size(436, 30);
+        txtName.TabIndex = 1;
+        // 
+        // lblName
+        // 
+        lblName.AutoSize = true;
+        lblName.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+        lblName.ForeColor = Color.FromArgb(120, 140, 130);
+        lblName.Location = new Point(24, 20);
+        lblName.Name = "lblName";
+        lblName.Size = new Size(110, 20);
+        lblName.TabIndex = 0;
+        lblName.Text = "Product Name";
+        // 
+        // AddProductForm
+        // 
+        AcceptButton = btnSave;
+        CancelButton = btnCancel;
+        ClientSize = new Size(482, 573);
+        Controls.Add(pnlBody);
+        Controls.Add(pnlFooter);
+        Controls.Add(panel1);
+        Font = new Font("Segoe UI", 9.5F);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        MaximumSize = new Size(500, 620);
+        MinimizeBox = false;
+        MinimumSize = new Size(500, 620);
+        Name = "AddProductForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "ProductForm";
+        Load += AddProductForm_Load;
+        panel1.ResumeLayout(false);
+        pnlFooter.ResumeLayout(false);
+        pnlBody.ResumeLayout(false);
+        pnlBody.PerformLayout();
+        ResumeLayout(false);
 
-        int x         = 24;
-        int y         = 20;
-        const int GAP = 14;
-        const int LH  = 18;
-        const int CH  = 36;
-        const int FW  = 436;
 
-        // Product Name
-        var lblName = MakeLabel("Product Name", x, y);   y += LH + 4;
-        txtName     = MakeTextBox(x, y, FW);             y += CH + GAP;
-
-        // Category
-        var lblCat  = MakeLabel("Category", x, y);       y += LH + 4;
-        cmbCategory = new ComboBox
-        {
-            Location      = new Point(x, y),
-            Size          = new Size(FW, CH),
-            DropDownStyle = ComboBoxStyle.DropDownList,
-            FlatStyle     = FlatStyle.Flat,
-            BackColor     = LIGHT_BG,
-            ForeColor     = TEXT_DARK,
-            Font          = new Font("Segoe UI", 10f),
-        };
-        y += CH + GAP;
-
-        // Price
-        var lblPrice = MakeLabel("Price ($)", x, y);     y += LH + 4;
-        txtPrice     = MakeTextBox(x, y, 160);           y += CH + GAP;
-
-        // Description
-        var lblDesc    = MakeLabel("Description  (optional)", x, y); y += LH + 4;
-        txtDescription = new TextBox
-        {
-            Location    = new Point(x, y),
-            Size        = new Size(FW, 76),
-            Multiline   = true,
-            BackColor   = LIGHT_BG,
-            ForeColor   = TEXT_DARK,
-            Font        = new Font("Segoe UI", 10f),
-            BorderStyle = BorderStyle.FixedSingle,
-            ScrollBars  = ScrollBars.Vertical
-        };
-        y += 76 + GAP;
-
-        // Available
-        chkAvailable = new CheckBox
-        {
-            Text      = "Available",
-            Location  = new Point(x, y),
-            AutoSize  = true,
-            Checked   = true,   // افتراضي: متاح
-            Font      = new Font("Segoe UI", 10f),
-            ForeColor = TEXT_DARK,
-            FlatStyle = FlatStyle.Flat
-        };
-        chkAvailable.FlatAppearance.CheckedBackColor = PRIMARY;
-        chkAvailable.FlatAppearance.BorderColor      = PRIMARY;
-        y += 30 + GAP;
-
-        // Error
-        lblError = new Label
-        {
-            Location  = new Point(x, y),
-            Size      = new Size(FW, 32),
-            ForeColor = Color.FromArgb(200, 40, 40),
-            Font      = new Font("Segoe UI", 9f),
-            Visible   = false,
-            AutoSize  = false
-        };
-
-        pnlBody.Controls.AddRange(new Control[]
-        {
-            lblName, txtName,
-            lblCat,  cmbCategory,
-            lblPrice, txtPrice,
-            lblDesc,  txtDescription,
-            chkAvailable,
-            lblError
-        });
-
-        // ── ترتيب الإضافة للفورم (مهم) ──────────────────────────────
-        this.Controls.Add(pnlFooter);
-        this.Controls.Add(pnlHeader);
-        this.Controls.Add(pnlBody);
-
-        this.AcceptButton = btnSave;
-        this.CancelButton = btnCancel;
     }
+    private Panel panel1;
+    private Label lblTitle;
+    private Panel pnlFooter;
+    private Panel pnlBody;
 
-    private static Label MakeLabel(string text, int x, int y)
-        => new Label
-        {
-            Text      = text,
-            Location  = new Point(x, y),
-            AutoSize  = true,
-            Font      = new Font("Segoe UI", 9f, FontStyle.Bold),
-            ForeColor = TEXT_GRAY
-        };
+    private Label lblName;
+    private TextBox txtName;
 
-    private static TextBox MakeTextBox(int x, int y, int width)
-        => new TextBox
-        {
-            Location    = new Point(x, y),
-            Size        = new Size(width, 36),
-            BackColor   = LIGHT_BG,
-            ForeColor   = TEXT_DARK,
-            Font        = new Font("Segoe UI", 10f),
-            BorderStyle = BorderStyle.FixedSingle
-        };
+    private Label lblCategory;
+    private ComboBox cmbCategory;
+
+    private Label lblPrice;
+    private TextBox txtPrice;
+
+    private Label lblDescription;
+    private TextBox txtDescription;
+
+    private CheckBox chkAvailable;
+    private Label lblError;
+
+    private Button btnSave;
+    private Button btnCancel;
 }

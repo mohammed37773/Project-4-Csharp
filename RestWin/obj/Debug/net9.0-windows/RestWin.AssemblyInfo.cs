@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestWin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41833fc5043b68c1f9b6d2a292ff2124847d95b5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c501e8d0b5a259c95da30743894183b4cfce03a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestWin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestWin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

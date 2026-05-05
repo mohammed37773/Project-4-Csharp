@@ -116,7 +116,6 @@ D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\bin\Debug\net9.0-windows\RestaurantOS.pdb
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.csproj.AssemblyReference.cache
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.Forms.AddProductForm.resources
-D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.Forms.EditProductForm.resources
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.Form1.resources
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.csproj.GenerateResource.cache
 D:\Project-4-Csharp-main (2)\Project-4-Csharp-main\Project-4-Csharp-main\RestWin\obj\Debug\net9.0-windows\RestWin.GeneratedMSBuildEditorConfig.editorconfig
